@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
 import { store_urls } from '@/lib/constants';
 
+const domain = 'https://evenx.io';
+
 export const siteConfig = {
   name: 'EvenX',
-  domain: 'https://www.evenx.io',
+  domain,
   ogImage: '/opengraph-image',
   description:
     'EvenX is a split bills app for roommates, trips, couples, and groups who want to split expenses, track shared spending, and settle up fast.',
@@ -23,8 +25,8 @@ export const siteConfig = {
   ],
   organization: {
     name: 'EvenX',
-    url: 'https://www.evenx.io',
-    logo: 'https://www.evenx.io/evenx-logo.png',
+    url: domain,
+    logo: `${domain}/evenx-logo.png`,
   },
 } as const;
 
