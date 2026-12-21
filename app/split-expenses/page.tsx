@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import SeoJsonLd from '@/components/SeoJsonLd';
 import SplitExpensesTool from '@/components/SplitExpensesTool';
 import Icon from '@/components/Icon';
+import { store_urls } from '@/lib/constants';
 import styles from '@/components/SplitExpensesTool.module.css';
 import { absoluteUrl, buildBreadcrumbJsonLd, buildHowToJsonLd, buildMetadata } from '@/lib/seo';
 
@@ -118,6 +119,22 @@ export default function SplitExpensesPage() {
       <main className={styles.page}>
         <div className={`site-container ${styles.pageShell}`}>
           <SplitExpensesTool />
+          <section className="mt-6 rounded-2xl bg-gradient-to-br from-primary-50 to-violet-50 p-6 text-center">
+            <h2 className="text-xl font-bold text-slate-900">Start a shared group in EvenX</h2>
+            <p className="mx-auto mt-2 max-w-lg text-sm text-slate-600">
+              Download the app, create a group, and invite your friends to add expenses and see who owes what.
+            </p>
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              <a href={store_urls.ios} target="_blank" rel="noopener noreferrer" className="store-button">
+                <Icon name="apple" size={22} />
+                App Store
+              </a>
+              <a href={store_urls.android} target="_blank" rel="noopener noreferrer" className="store-button">
+                <Icon name="google-play" size={22} />
+                Google Play
+              </a>
+            </div>
+          </section>
           <section className={styles.surface} style={{ marginTop: '1rem' }}>
             <h2 style={{ marginBottom: '0.5rem', color: 'var(--color-neutral-900)' }}>
               Next page for rent and alternatives
